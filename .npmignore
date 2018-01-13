@@ -1,0 +1,4 @@
+**/.*
+./ajaxchimp.jquery.json
+./MINIFY.md
+!bower.json
